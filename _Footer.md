@@ -1,1 +1,1 @@
-[https://github.com/awrcdhj/cirrus-Cl/raw/Surge4/iOS](https://github.com/awrcdhj/http://localhost:6171)
+[https://github.com/awrcdhj/cirrus-Cl/raw/Surge4/iOS](https://github.com/awrcdhj)
