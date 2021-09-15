@@ -1,1 +1,1 @@
-[https://raw.githubusercontent.com/awrcdhj/SURGE_IOS/Surge4/surfeURL.txt](http://6677@127.0.0.1:6171)
+[https://raw.githubusercontent.com/awrcdhj/SURGE_IOS/Surge4/surfeURL.txt](http://localhost:6171)
